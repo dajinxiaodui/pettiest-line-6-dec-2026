@@ -8,7 +8,7 @@ text of 1 to 140 characters, not only white space.
 
 import os
 
-LINE = "The spellchecker underlined my own name in red, then suggested I spell it differently."
+LINE = "The password manager filled in my own password for me, then told me it was wrong."
 
 
 def main() -> None:
